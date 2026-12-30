@@ -33,3 +33,63 @@ release. Add a tool name to select part of the graph. For example, run
 - [ ] If setup, runtime, or package-manager behavior looks wrong, run `vp env doctor` and include its output when asking for help.
 
 <!--VITE PLUS END-->
+
+# AGENTS.md
+
+## Project Overview
+
+Agent Command Center is a multi-provider AI
+agent orchestration platform.
+
+The platform supports:
+
+- OpenAI Codex
+- Anthropic Claude Code
+- Google Gemini CLI
+
+It supports local and remote execution.
+
+## Architecture
+
+- Frontend: React + TypeScript
+- Backend: NestJS
+- Database: PostgreSQL
+- Queue: Redis + BullMQ
+- Communication: REST + WebSocket
+- Package Manager: pnpm
+- Monorepo: Vite+
+
+## Engineering Principles
+
+- Follow SOLID principles where appropriate.
+- Prefer simple and maintainable solutions.
+- Avoid unnecessary dependencies.
+- Use TypeScript strict mode.
+- Keep modules independent.
+- Respect existing architectural decisions.
+
+## Development Rules
+
+- Read relevant documentation before coding.
+- Do not modify shared contracts without
+  checking dependent modules.
+- Do not introduce new architectural patterns
+  without documenting the decision.
+- Never expose credentials or secrets.
+- Add tests for new business rules.
+
+## Quality Gates
+
+Before completing a task:
+
+1. Run lint.
+2. Run typecheck.
+3. Run relevant unit tests.
+4. Report modified files.
+5. Report unresolved issues.
+
+## Git Rules
+
+- Never commit directly to main.
+- Use dedicated branches or worktrees.
+- Do not merge without approval.
